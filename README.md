@@ -3,7 +3,7 @@
 For FlareUI: right-clicks on the bank, a vendor or a quest window open what they should,
 not the chat tab menu.
 
-For WoW Forever.
+For WoW Forever. Does one job: fixes that one FlareUI click bug.
 
 ![A vendor over the chat tabs: before, right-clicking Refreshing Spring Water opens the chat tab
 menu; with Meio Flare Fixes, the click reaches the item and its tooltip shows](docs/before-after.png)
@@ -18,7 +18,7 @@ vendors and quests. Clicks there went to the chat tab instead of the window.
 - Chat tabs work as before
 - During a fight it waits and catches up when the fight ends
 
-No settings, no slash commands.
+No settings, no slash commands. New extras start off.
 
 FlareUI 7.0.17 fixed this itself: on 7.0.17 or newer Meio Flare Fixes does nothing, so you
 can disable it. Older FlareUI still needs it.
